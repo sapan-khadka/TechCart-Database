@@ -24,7 +24,7 @@
 ### carts
 - cart_id — primary key
 - user_id — foreign key to users
-- status — active or checked_out
+- user_id is unique, allowing one cart per user
 
 ### cart_items
 - cart_item_id — primary key
